@@ -1,0 +1,20 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# OpenCore logs & config backups
+opencore-*.txt
+**/config.plist.bak*
+**/config.plist.before*
+**/config.plist.nullmoth*
+**/config.plist.orig*
+**/*.bak
+
+# System / unrelated EFI folders
+EFI/APPLE/
+EFI/Microsoft/
+EFI/ubuntu/
+System Volume Information/
