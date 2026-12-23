@@ -156,6 +156,6 @@ OpenCore EFI configuration for **Lenovo ThinkBook 16p Gen 6 ADR (`21U1`)** power
 - [trulyspinach](https://github.com/trulyspinach/SMCAMDProcessor) — AMDRyzenCPUPowerManagement & SMCAMDProcessor
 - **WTLWireless** & **NullMoth** contributors — MediaTek MT7925 Wi-Fi/BT and NVIDIA GPU macOS enablement
 
-The configuration files and documentation in this repository are released under the [MIT License](LICENSE). All included third-party binaries, drivers, and kexts remain subject to their respective upstream licenses.
+The configuration files and documentation in this repository are released under the [MITNC-1.0](LICENSE). All included third-party binaries, drivers, and kexts remain subject to their respective upstream licenses.
 
 > **Disclaimer / 免责声明**：本 EFI 仅供学习与技术交流，刷写或替换 EFI 前请做好备份，使用本配置造成的任何数据丢失或硬件问题由使用者自行承担。
